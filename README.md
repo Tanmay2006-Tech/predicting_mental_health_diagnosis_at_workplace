@@ -71,6 +71,10 @@ The goal of this project is to:
 
 # 📂 Dataset Information
 
+## Dataset Use
+
+**https://www.kaggle.com/datasets/hamnamunir/mental-health-in-the-workplace-2020-2024**
+
 ## Dataset Features
 
 - 10,000 employee records
